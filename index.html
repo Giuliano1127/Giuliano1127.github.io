@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Giuliano Barone | Automação e robótica</title>
+<meta name="description" content="Portfólio de Giuliano Barone: projetos com CLP, supervisório, ESP32, visão computacional e robô KUKA.">
+<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;600&family=Barlow+Condensed:wght@700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#eef1f2;--ink:#17222b;--soft:#4b5b67;--wire:#0b5fa5;--line:#c3ced4}
+@media(prefers-color-scheme:dark){:root{color-scheme:dark;--bg:#141c22;--ink:#e8eef1;--soft:#a5b4be;--wire:#6cbcff;--line:#32424e}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:1.0625rem/1.6 Barlow,system-ui,sans-serif}
+main{max-width:58rem;margin:0 auto;padding:3rem 1.25rem}
+h1,h2{font-family:"Barlow Condensed","Arial Narrow",sans-serif;line-height:1.05;margin:0 0 .5rem}
+h1{font-size:clamp(3rem,10vw,5rem)}
+h2{font-size:1.9rem}
+p{max-width:38rem;margin:0 0 .75rem}
+a{color:var(--wire);font-weight:600;text-underline-offset:3px}
+a:focus-visible{outline:3px solid var(--wire);outline-offset:3px}
+nav{display:flex;flex-wrap:wrap;gap:1.25rem}
+/* diagrama ladder: trilhos laterais, um degrau por projeto */
+.ladder{border-inline:4px solid var(--wire);margin:3rem 0}
+article{padding:0 1.5rem 2.5rem}
+.rung{display:flex;align-items:center;margin:0 -1.5rem 1.25rem;height:2rem}
+.rung::before,.rung::after{content:"";height:2px;background:var(--wire)}
+.rung::before{width:1.5rem}
+.rung::after{flex:1}
+.rung span{width:.9rem;height:2rem;border-inline:3px solid var(--wire)}
+.tools{color:var(--soft)}
+.shots{display:grid;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr));gap:1rem;margin:1rem 0}
+img{width:100%;height:auto;border:1px solid var(--line)}
+</style>
+</head>
+<body>
+<main>
+<header>
+<h1>Giuliano Barone</h1>
+<p>Técnico em Mecatrônica e graduando em Automação Industrial na FATEC Itaquera, com experiência em manutenção elétrica industrial. Busco atuar com automação e quero me aprofundar em robótica e sistemas autônomos.</p>
+<nav aria-label="Contato">
+<a href="https://www.linkedin.com/in/giuliano-barone-6a3a67249/">LinkedIn</a>
+<a href="https://github.com/Giuliano1127">GitHub</a>
+<a href="mailto:giuliano.m.b98@gmail.com">giuliano.m.b98@gmail.com</a>
+</nav>
+</header>
+
+<div class="ladder">
+<article>
+<div class="rung" aria-hidden="true"><span></span></div>
+<h2>Monitoramento de equipamento de elevação (TCC)</h2>
+<p>ESP32 comanda o motor em bancada e envia altura e corrente por MQTT para um painel no Node-RED.</p>
+<div class="shots">
+<img src="https://github.com/user-attachments/assets/46843d6f-fa32-4867-a63c-93740532db1a" alt="Bancada do protótipo" loading="lazy">
+<img src="https://github.com/user-attachments/assets/f4351bb0-8ade-4fe9-b473-4ddff3a1673f" alt="Tela de supervisão e acionamento" loading="lazy">
+</div>
+<p class="tools">ESP32, C++, MQTT, Node-RED</p>
+<a href="https://github.com/Giuliano1127/TCCFATEC">Código do TCC</a>
+</article>
+
+<article>
+<div class="rung" aria-hidden="true"><span></span></div>
+<h2>Linha de usinagem, do CLP ao supervisório</h2>
+<p>Planta simulada com 3 células CNC e paletizadora. O supervisório mostra Kanban, contagem por célula e alertas de manutenção.</p>
+<p>Projeto em dupla. Atuei na parte prática: planta, lógica, supervisão e integração.</p>
+<p class="tools">Factory I/O, CODESYS (ladder), Elipse E3, OPC DA</p>
+<a href="https://github.com/Giuliano1127/FactoryIO">Vídeo e arquivos da usinagem</a>
+</article>
+
+<article>
+<div class="rung" aria-hidden="true"><span></span></div>
+<h2>Visão computacional integrada ao CLP</h2>
+<p>A câmera detecta objetos vermelhos e verdes, e o resultado é enviado ao CODESYS.</p>
+<p class="tools">Python, OpenCV, OPC UA, CODESYS</p>
+<a href="https://github.com/Giuliano1127/Python/tree/main/Projeto-OpenCV-OPCUA-Codesys">Vídeo e código da visão</a>
+</article>
+
+<article>
+<div class="rung" aria-hidden="true"><span></span></div>
+<h2>Paletização com robô KUKA</h2>
+<p>Programação offline no RoboDK: o manipulador organiza as caixas no pallet.</p>
+<p class="tools">RoboDK, KUKA</p>
+<a href="https://github.com/Giuliano1127/Robotic-/blob/main/RoboDKprojects.md">Vídeo e arquivos da paletização</a>
+</article>
+</div>
+
+<section>
+<h2>Para onde quero evoluir</h2>
+<p>Quero me aprimorar em robótica e sistemas autônomos. Meus próximos objetivos são unir um ESP32-CAM, Python e RoboDK em uma célula guiada por visão e, depois, estudar ROS 2 com navegação e manipulação.</p>
+</section>
+</main>
+</body>
+</html>
